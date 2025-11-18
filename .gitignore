@@ -1,0 +1,48 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+# ==================================
+# Thêm vào: Các file nhạy cảm và Config
+# ==================================
+
+# File chứa mật khẩu không được đưa lên
+.env
+
+# File cấu hình của Spring Boot (nếu bạn dùng)
+/src/main/resources/application.yaml
+
+# Log files
+*.log
+*.log.*
